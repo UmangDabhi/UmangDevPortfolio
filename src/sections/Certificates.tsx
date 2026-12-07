@@ -6,7 +6,7 @@ import { certificates } from "../data/portfolio";
 const Certificates = () => (
   <section id="certificates" className="py-24 sm:py-32">
     <div className="section-shell">
-      <SectionHeading index="06" label="Certificates" title="Learning, verified" />
+      <SectionHeading index="05" label="Certificates" title="Learning, verified" />
 
       <div className="grid sm:grid-cols-2 gap-5">
         {certificates.map((cert, index) => (

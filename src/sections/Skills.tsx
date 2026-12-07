@@ -6,7 +6,7 @@ const Skills = () => {
   return (
     <section id="skills" className="py-24 sm:py-32">
       <div className="section-shell">
-        <SectionHeading index="05" label="Skills & tools" title="The toolbox" />
+        <SectionHeading index="04" label="Skills & tools" title="The toolbox" />
         <p className="max-w-2xl text-sm leading-relaxed text-mist-400 mb-8">
           A practical mix of technologies and engineering methods from recent product work. The stack is selected to fit each project.
         </p>

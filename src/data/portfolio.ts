@@ -4,20 +4,20 @@ export const profile = {
   role: "Full Stack Developer",
   tagline: "MERN · PERN · AI, Cloud & MCP",
   summary:
-    "Full-stack developer and CodeBoss co-founder building scalable business platforms, data workflows, real-time applications, and AI-integrated products.",
+    "Full-stack developer building scalable business platforms, data workflows, real-time applications, and AI-integrated products.",
   email: "umangdabhi3004@gmail.com",
   phone: "+91 70430 45865",
   phoneHref: "tel:+917043045865",
   location: "Gujarat, India",
   github: "https://github.com/UmangDabhi",
   linkedin: "https://www.linkedin.com/in/umang-dabhi-20b215246/",
-  resume: "/resume.docx",
+  resume: "/resume.pdf",
   available: true,
 };
 
 export const about = {
   paragraphs: [
-    "I'm a full-stack developer and co-founder of CodeBoss, working across web applications, multi-tenant business platforms, data-processing systems, real-time products, and AI-integrated workflows.",
+    "I'm a full-stack developer working across web applications, multi-tenant business platforms, data-processing systems, real-time products, and AI-integrated workflows.",
     "My work spans frontend, backend, databases, queues, third-party integrations, testing, and cloud deployment. I focus on turning business requirements into configurable, reusable systems and on validating AI-assisted work through engineering review and testing.",
     "I enjoy collaborating with teams, breaking down complex requirements, and helping other developers grow through practical guidance.",
   ],
@@ -51,23 +51,11 @@ export interface Experience {
   company: string;
   location?: string;
   duration: string;
-  type: "Founder" | "Full-time" | "Internship";
+  type: "Full-time" | "Internship";
   achievements: string[];
 }
 
 export const experiences: Experience[] = [
-  {
-    role: "Co-Founder & Full-Stack Developer",
-    company: "CodeBoss",
-    location: "Gujarat, India",
-    duration: "2026 – Present",
-    type: "Founder",
-    achievements: [
-      "Co-founded CodeBoss with Kishan Godhaniya and lead client discovery, solution planning, and delivery coordination.",
-      "Shape scopes for websites, e-commerce, AI integrations, automations, applications, and custom platforms.",
-      "Bring in specialists or partner companies when a project needs additional capacity or expertise.",
-    ],
-  },
   {
     role: "Full-Stack Developer",
     company: "Tops Infosolution Pvt. Ltd.",
@@ -375,7 +363,6 @@ export const certificates: Certificate[] = [
 
 export const navLinks = [
   { id: "about", label: "About" },
-  { id: "freelancing", label: "Freelance" },
   { id: "experience", label: "Experience" },
   { id: "projects", label: "Projects" },
   { id: "skills", label: "Skills" },
