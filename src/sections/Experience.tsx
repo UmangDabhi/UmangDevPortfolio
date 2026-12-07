@@ -6,7 +6,7 @@ import { experiences } from "../data/portfolio";
 const Experience = () => (
   <section id="experience" className="py-24 sm:py-32">
     <div className="section-shell">
-      <SectionHeading index="02" label="Experience" title="Where I've shipped" />
+      <SectionHeading index="03" label="Experience" title="Where I've shipped" />
 
       <div className="relative">
         <span

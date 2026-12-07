@@ -24,7 +24,7 @@ const Contact = () => {
         aria-hidden
       />
       <div className="section-shell relative">
-        <SectionHeading index="06" label="Contact" title="Let's build something" />
+        <SectionHeading index="07" label="Contact" title="Let's build something" />
 
         <div className="grid lg:grid-cols-2 gap-6">
           {/* Info panel */}

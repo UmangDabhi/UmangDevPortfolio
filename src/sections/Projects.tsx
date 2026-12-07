@@ -97,7 +97,7 @@ const ProjectCard = ({ project, featured, artIndex }: { project: Project; featur
 const Projects = () => (
   <section id="projects" className="py-24 sm:py-32">
     <div className="section-shell">
-      <SectionHeading index="03" label="Projects" title="Selected work" />
+      <SectionHeading index="04" label="Projects" title="Selected work" />
 
       <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 auto-rows-fr">
         {projects.map((project, index) => (
@@ -111,7 +111,7 @@ const Projects = () => (
 
       <Reveal delay={0.2} className="mt-10 text-center">
         <p className="text-sm text-mist-500">
-          Most client work is under NDA — happy to walk through architecture and decisions in a call.
+          More selected work is being added as client approvals allow.
         </p>
       </Reveal>
     </div>

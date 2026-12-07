@@ -9,7 +9,7 @@ const Skills = () => {
   return (
     <section id="skills" className="py-24 sm:py-32">
       <div className="section-shell">
-        <SectionHeading index="04" label="Skills" title="The toolbox" />
+        <SectionHeading index="05" label="Skills" title="The toolbox" />
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {skillGroups.map((group, groupIndex) => (

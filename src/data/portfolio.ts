@@ -114,48 +114,13 @@ export interface Project {
 
 export const projects: Project[] = [
   {
-    title: "ScienceExperts — E-Learning Platform",
-    stack: ["PERN", "NestJS", "React", "PostgreSQL", "S3", "EC2"],
+    title: "Atirek Aahar — KOVA",
+    stack: ["Product Website", "Brand Story", "Responsive Design"],
     description:
-      "A full-featured E-learning platform with secure payment integration, quiz modules, role-based access, and scalable AWS deployment.",
+      "A product-led website presenting KOVA, Atirek Aahar’s natural hydration drink, with a clear journey from product discovery to enquiry.",
     isConfidential: false,
-    demo: "https://shreeedu.co.in/",
+    demo: "https://atirekaahar.com/",
     featured: true,
-  },
-  {
-    title: "Bank Document Verification System",
-    stack: ["PERN", "PostgreSQL", "NestJS", "ReactJS", "Docker"],
-    description:
-      "A secure system for verifying customer loan requirements, letting banks decide outcomes based on their own dynamic rules — scalable PERN stack with containerized deployment.",
-    isConfidential: true,
-  },
-  {
-    title: "AI Property Chat Bot",
-    stack: ["Gemini API", "NestJS", "Custom Scraper", "Double-Tick", "Docker"],
-    description:
-      "An AI-powered real estate assistant with web scraping capabilities, built using Gemini API and containerized services.",
-    isConfidential: true,
-  },
-  {
-    title: "Streaming Web App",
-    stack: ["React", "Redux Toolkit", "Agora-RTC", "Socket.io", "TailwindCSS"],
-    description:
-      "Real-time video streaming platform with chat functionality using Agora RTC and live socket communication.",
-    isConfidential: true,
-  },
-  {
-    title: "Cricket Fantasy App",
-    stack: ["React", "Redux Toolkit", "Socket.io"],
-    description:
-      "Live cricket fantasy web app with real-time scoring and player stats using sockets and Redux state management.",
-    isConfidential: true,
-  },
-  {
-    title: "Travel Admin Website",
-    stack: ["PERN", "PostgreSQL", "NestJS", "ReactJS"],
-    description:
-      "Admin panel for travel management, including user roles, trip tracking, and custom dashboard analytics.",
-    isConfidential: true,
   },
 ];
 
@@ -238,6 +203,7 @@ export interface Certificate {
   description: string;
   type: string;
   path: string;
+  verifyUrl?: string;
 }
 
 export const certificates: Certificate[] = [
@@ -277,10 +243,47 @@ export const certificates: Certificate[] = [
     type: "Offline",
     path: "/certificates/GameDevCertificate.jpg",
   },
+  {
+    title: "Claude Code in Action",
+    issuer: "Claude Academy",
+    date: "Dec 2026",
+    description: "Course completion badge for practical Claude Code workflows.",
+    type: "AI Development",
+    path: "/certificates/claude-code-in-action.pdf",
+    verifyUrl: "https://academy.claude.com/verify/426e453f77b25741529d45df9c7468eb",
+  },
+  {
+    title: "Introduction to Model Context Protocol",
+    issuer: "Claude Academy",
+    date: "Dec 2026",
+    description: "Course completion badge covering Model Context Protocol fundamentals.",
+    type: "AI Development",
+    path: "/certificates/introduction-to-model-context-protocol.pdf",
+    verifyUrl: "https://academy.claude.com/verify/828dc3a5636db01b25ea597153b0923a",
+  },
+  {
+    title: "Model Context Protocol: Advanced Topics",
+    issuer: "Claude Academy",
+    date: "Dec 2026",
+    description: "Course completion badge covering advanced Model Context Protocol topics.",
+    type: "AI Development",
+    path: "/certificates/model-context-protocol-advanced-topics.pdf",
+    verifyUrl: "https://academy.claude.com/verify/0ee675ddff50b885c96a22f0365b932d",
+  },
+  {
+    title: "Claude Code 101",
+    issuer: "Claude Academy",
+    date: "Dec 2026",
+    description: "Course completion badge for Claude Code fundamentals.",
+    type: "AI Development",
+    path: "/certificates/claude-code-101.pdf",
+    verifyUrl: "https://academy.claude.com/verify/2ccad85bb080719168b8a6256114f5b5",
+  },
 ];
 
 export const navLinks = [
   { id: "about", label: "About" },
+  { id: "freelancing", label: "Freelance" },
   { id: "experience", label: "Experience" },
   { id: "projects", label: "Projects" },
   { id: "skills", label: "Skills" },
