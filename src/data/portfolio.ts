@@ -107,7 +107,7 @@ export const experiences: Experience[] = [
 
 export const stats = [
   { label: "Years of Experience", value: "3+" },
-  { label: "Work & Founder Roles", value: "5" },
+  { label: "Work Experiences", value: "4" },
   { label: "Tools & Technologies", value: "30+" },
 ];
 
