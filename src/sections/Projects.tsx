@@ -26,7 +26,7 @@ const ProjectArt = ({ title, artIndex, featured }: { title: string; artIndex: nu
   const art = ART_STYLES[artIndex % ART_STYLES.length];
   return (
     <div
-      className={`relative -mx-7 -mt-7 mb-6 overflow-hidden ${featured ? "sm:-mx-9 sm:-mt-9 h-40 sm:h-52" : "h-28"}`}
+      className={`relative -mx-7 -mt-7 mb-6 overflow-hidden ${featured ? "sm:-mx-9 sm:-mt-9 h-40 sm:h-56 lg:h-64" : "h-28"}`}
       aria-hidden
     >
       <div className={`absolute inset-0 bg-gradient-to-br ${art.gradient}`} />
@@ -47,22 +47,29 @@ const ProjectCard = ({ project, featured, artIndex }: { project: Project; featur
     <Wrapper
       {...(project.demo ? { href: project.demo, target: "_blank", rel: "noreferrer" } : {})}
       className={`group glass-card glass-card-hover relative flex flex-col p-7 overflow-hidden ${
-        featured ? "sm:col-span-2 sm:row-span-2 sm:p-9" : ""
+        featured ? "sm:row-span-2 sm:p-9 lg:min-h-[36rem]" : ""
       } ${project.demo ? "cursor-pointer" : ""}`}
     >
       <ProjectArt title={project.title} artIndex={artIndex} featured={featured} />
 
       <div className="flex items-start justify-between gap-3 mb-4">
-        {project.isConfidential ? (
-          <span className="flex items-center gap-1.5 px-2.5 py-1 text-[0.65rem] font-mono uppercase tracking-wider rounded-full border border-amber-400/30 text-amber-300 bg-amber-400/10">
-            <Lock className="h-3 w-3" />
-            NDA
-          </span>
-        ) : (
-          <span className="px-2.5 py-1 text-[0.65rem] font-mono uppercase tracking-wider rounded-full border border-emerald-400/30 text-emerald-300 bg-emerald-400/10">
-            Live
-          </span>
-        )}
+        <div className="flex flex-wrap items-center gap-2">
+          {featured && (
+            <span className="px-2.5 py-1 text-[0.65rem] font-mono uppercase tracking-wider rounded-full border border-glow-cyan/30 text-glow-cyan bg-glow-cyan/10">
+              Featured
+            </span>
+          )}
+          {project.isConfidential ? (
+            <span className="flex items-center gap-1.5 px-2.5 py-1 text-[0.65rem] font-mono uppercase tracking-wider rounded-full border border-amber-400/30 text-amber-300 bg-amber-400/10">
+              <Lock className="h-3 w-3" />
+              NDA
+            </span>
+          ) : (
+            <span className="px-2.5 py-1 text-[0.65rem] font-mono uppercase tracking-wider rounded-full border border-emerald-400/30 text-emerald-300 bg-emerald-400/10">
+              Live
+            </span>
+          )}
+        </div>
         {project.demo && (
           <ArrowUpRight className="h-5 w-5 text-mist-500 group-hover:text-glow-cyan group-hover:translate-x-0.5 group-hover:-translate-y-0.5 transition-all" />
         )}
@@ -99,9 +106,9 @@ const Projects = () => (
     <div className="section-shell">
       <SectionHeading index="03" label="Projects" title="Selected work" />
 
-      <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5 auto-rows-fr">
+      <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-5 auto-rows-fr">
         {projects.map((project, index) => (
-          <Reveal key={project.title} delay={(index % 3) * 0.07} className={project.featured ? "sm:col-span-2 sm:row-span-2 flex" : "flex"}>
+          <Reveal key={project.title} delay={(index % 3) * 0.07} className={project.featured ? "sm:row-span-2 flex min-w-0" : "flex min-w-0"}>
             <TiltCard className="flex">
               <ProjectCard project={project} featured={Boolean(project.featured)} artIndex={index} />
             </TiltCard>

@@ -62,7 +62,13 @@ export const experiences: Experience[] = [
     location: "",
     duration: "Aug 2025 – Present",
     type: "Full-time",
-    achievements: [],
+    achievements: [
+      "Developed and maintained scalable web applications.",
+      "Contributed to DevOps work across deployment and application operations.",
+      "Worked as part of a large team and collaborated across functions to deliver production-ready features.",
+      "Joined daily client-facing meetings with international clients to discuss progress and requirements.",
+      "Developed features using both JavaScript and Python.",
+    ],
   },
   {
     role: "MERN Stack Developer",
@@ -137,7 +143,6 @@ export const projects: Project[] = [
       "A full-featured E-learning platform with secure payment integration, quiz modules, role-based access, and scalable AWS deployment.",
     isConfidential: false,
     demo: "https://shreeedu.co.in/",
-    featured: true,
   },
   {
     title: "Bank Document Verification System",
