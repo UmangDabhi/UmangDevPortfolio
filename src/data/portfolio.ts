@@ -2,24 +2,24 @@ export const profile = {
   name: "Umang R. Dabhi",
   firstName: "Umang",
   role: "Full Stack Developer",
-  tagline: "MERN · PERN · AI Integration",
+  tagline: "MERN · PERN · AI, Cloud & MCP",
   summary:
-    "Dynamic full stack developer skilled in building scalable, real-world applications using modern tech stacks. Passionate about solving problems through clean, functional code.",
+    "Full-stack developer and CodeBoss co-founder building scalable business platforms, data workflows, real-time applications, and AI-integrated products.",
   email: "umangdabhi3004@gmail.com",
   phone: "+91 70430 45865",
   phoneHref: "tel:+917043045865",
   location: "Gujarat, India",
   github: "https://github.com/UmangDabhi",
   linkedin: "https://www.linkedin.com/in/umang-dabhi-20b215246/",
-  resume: "/resume.pdf",
+  resume: "/resume.docx",
   available: true,
 };
 
 export const about = {
   paragraphs: [
-    "I'm a passionate full stack developer with expertise in modern web technologies and a strong foundation in computer science principles. My journey in software development has been driven by curiosity and a desire to create meaningful solutions.",
-    "With experience across the entire development lifecycle, I've worked on projects ranging from e-learning platforms to game development, always focusing on clean, maintainable code and user-centric design.",
-    "I thrive in collaborative environments and enjoy mentoring junior developers, sharing knowledge.",
+    "I'm a full-stack developer and co-founder of CodeBoss, working across web applications, multi-tenant business platforms, data-processing systems, real-time products, and AI-integrated workflows.",
+    "My work spans frontend, backend, databases, queues, third-party integrations, testing, and cloud deployment. I focus on turning business requirements into configurable, reusable systems and on validating AI-assisted work through engineering review and testing.",
+    "I enjoy collaborating with teams, breaking down complex requirements, and helping other developers grow through practical guidance.",
   ],
   philosophy:
     "Code is poetry written in logic. Every function should tell a story, every variable should have purpose, and every solution should be elegant in its simplicity.",
@@ -41,7 +41,7 @@ export interface Education {
 }
 
 export const education: Education[] = [
-  { level: "B.Tech IT", institute: "Marwadi University", score: "CGPA 9.60", period: "2021 – 2025" },
+  { level: "B.Tech IT", institute: "Marwadi University", score: "Gold Medalist, 1st Rank · CGPA 9.60/10", period: "2021 – 2025" },
   { level: "12th GSEB", institute: "Jay Somnath High School", score: "76.15%", period: "May 2021" },
   { level: "10th GSEB", institute: "Matruchhaya High School", score: "86.83% · 98.46 percentile", period: "March 2019" },
 ];
@@ -49,18 +49,38 @@ export const education: Education[] = [
 export interface Experience {
   role: string;
   company: string;
-  location: string;
+  location?: string;
   duration: string;
-  type: "Full-time" | "Internship";
+  type: "Founder" | "Full-time" | "Internship";
   achievements: string[];
 }
 
 export const experiences: Experience[] = [
   {
+    role: "Co-Founder & Full-Stack Developer",
+    company: "CodeBoss",
+    location: "Gujarat, India",
+    duration: "2026 – Present",
+    type: "Founder",
+    achievements: [
+      "Co-founded CodeBoss with Kishan Godhaniya and lead client discovery, solution planning, and delivery coordination.",
+      "Shape scopes for websites, e-commerce, AI integrations, automations, applications, and custom platforms.",
+      "Bring in specialists or partner companies when a project needs additional capacity or expertise.",
+    ],
+  },
+  {
+    role: "Full-Stack Developer",
+    company: "Tops Infosolution Pvt. Ltd.",
+    location: "",
+    duration: "Aug 2025 – Present",
+    type: "Full-time",
+    achievements: [],
+  },
+  {
     role: "MERN Stack Developer",
     company: "InitFusion Pvt. Ltd.",
     location: "Ahmedabad, India",
-    duration: "June 2024 – Present",
+    duration: "Jul 2024 – Jul 2025",
     type: "Full-time",
     achievements: [
       "Developed and maintained scalable web applications using the MERN stack.",
@@ -70,10 +90,10 @@ export const experiences: Experience[] = [
     ],
   },
   {
-    role: "Backend Intern",
+    role: "Backend Developer Intern",
     company: "FlashPackers Inc.",
     location: "Remote",
-    duration: "Jan 2024 – June 2024",
+    duration: "Jan 2024 – Jul 2024",
     type: "Internship",
     achievements: [
       "Developed scalable RESTful APIs using Node.js and Express.js.",
@@ -98,9 +118,9 @@ export const experiences: Experience[] = [
 ];
 
 export const stats = [
-  { label: "Years of Experience", value: "2+" },
-  { label: "Projects Completed", value: "15+" },
-  { label: "Technologies Mastered", value: "10+" },
+  { label: "Years of Experience", value: "3+" },
+  { label: "Work & Founder Roles", value: "5" },
+  { label: "Tools & Technologies", value: "30+" },
 ];
 
 export interface Project {
@@ -122,78 +142,150 @@ export const projects: Project[] = [
     demo: "https://atirekaahar.com/",
     featured: true,
   },
+  {
+    title: "ScienceExperts — E-Learning Platform",
+    stack: ["PERN", "NestJS", "React", "PostgreSQL", "S3", "EC2"],
+    description:
+      "A full-featured E-learning platform with secure payment integration, quiz modules, role-based access, and scalable AWS deployment.",
+    isConfidential: false,
+    demo: "https://shreeedu.co.in/",
+    featured: true,
+  },
+  {
+    title: "Bank Document Verification System",
+    stack: ["PERN", "PostgreSQL", "NestJS", "ReactJS", "Docker"],
+    description:
+      "A secure system for verifying customer loan requirements, letting banks decide outcomes based on their own dynamic rules — scalable PERN stack with containerized deployment.",
+    isConfidential: true,
+  },
+  {
+    title: "AI Property Chat Bot",
+    stack: ["Gemini API", "NestJS", "Custom Scraper", "Double-Tick", "Docker"],
+    description:
+      "An AI-powered real estate assistant with web scraping capabilities, built using Gemini API and containerized services.",
+    isConfidential: true,
+  },
+  {
+    title: "Streaming Web App",
+    stack: ["React", "Redux Toolkit", "Agora-RTC", "Socket.io", "TailwindCSS"],
+    description:
+      "Real-time video streaming platform with chat functionality using Agora RTC and live socket communication.",
+    isConfidential: true,
+  },
+  {
+    title: "Cricket Fantasy App",
+    stack: ["React", "Redux Toolkit", "Socket.io"],
+    description:
+      "Live cricket fantasy web app with real-time scoring and player stats using sockets and Redux state management.",
+    isConfidential: true,
+  },
+  {
+    title: "Travel Admin Website",
+    stack: ["PERN", "PostgreSQL", "NestJS", "ReactJS"],
+    description:
+      "Admin panel for travel management, including user roles, trip tracking, and custom dashboard analytics.",
+    isConfidential: true,
+  },
 ];
 
 export interface SkillGroup {
   category: string;
-  skills: { name: string; level: number }[];
+  skills: { name: string }[];
 }
 
 export const skillGroups: SkillGroup[] = [
   {
     category: "Frontend",
     skills: [
-      { name: "React", level: 90 },
-      { name: "Redux Toolkit", level: 90 },
-      { name: "TypeScript", level: 85 },
-      { name: "JavaScript", level: 95 },
-      { name: "Tailwind CSS", level: 90 },
-      { name: "HTML/CSS", level: 95 },
+      { name: "React" },
+      { name: "TypeScript" },
+      { name: "JavaScript" },
+      { name: "Next.js" },
+      { name: "Vite" },
+      { name: "HTML & CSS" },
+      { name: "Tailwind CSS" },
+      { name: "Bootstrap" },
+      { name: "MUI" },
+      { name: "Ant Design" },
+      { name: "Redux Toolkit" },
+      { name: "TanStack Query" },
+      { name: "Apollo Client" },
     ],
   },
   {
     category: "Backend",
     skills: [
-      { name: "NestJS", level: 90 },
-      { name: "Node.js", level: 90 },
-      { name: "Express.js", level: 90 },
+      { name: "NestJS" },
+      { name: "Node.js" },
+      { name: "Express.js" },
+      { name: "GraphQL / Apollo" },
+      { name: "REST APIs" },
+      { name: "WebSockets / Socket.IO" },
     ],
   },
   {
     category: "Databases",
     skills: [
-      { name: "PostgreSQL", level: 90 },
-      { name: "MongoDB", level: 85 },
+      { name: "PostgreSQL" },
+      { name: "MongoDB" },
+      { name: "Prisma ORM" },
+      { name: "Redis" },
+      { name: "BullMQ" },
     ],
   },
   {
-    category: "Code Concepts",
+    category: "Architecture & Access",
     skills: [
-      { name: "OOP", level: 90 },
-      { name: "Schema Design", level: 85 },
-      { name: "Data Structures", level: 75 },
+      { name: "Multi-tenant systems" },
+      { name: "Schema design" },
+      { name: "RBAC / ABAC" },
+      { name: "OOP, SOLID, DRY" },
+      { name: "Configurable workflows" },
     ],
   },
   {
     category: "Dev Tools",
     skills: [
-      { name: "Git", level: 90 },
-      { name: "Docker", level: 75 },
-      { name: "VS Code", level: 95 },
-      { name: "Postman", level: 80 },
+      { name: "Git" },
+      { name: "GitHub Actions" },
+      { name: "Docker" },
+      { name: "Postman" },
+      { name: "ESLint" },
+      { name: "Vitest" },
+      { name: "Playwright E2E" },
     ],
   },
   {
-    category: "Cloud & Basics",
+    category: "Cloud & DevOps",
     skills: [
-      { name: "AWS", level: 50 },
-      { name: "Linux", level: 70 },
-      { name: "Nginx", level: 50 },
+      { name: "AWS EC2 / S3" },
+      { name: "Google Cloud Run" },
+      { name: "Cloud SQL / Pub/Sub" },
+      { name: "Cloud Storage / Secrets" },
+      { name: "Linux" },
+      { name: "Nginx" },
+    ],
+  },
+  {
+    category: "AI Engineering",
+    skills: [
+      { name: "Claude & Codex workflows" },
+      { name: "MCP server development" },
+      { name: "Reusable AI skills" },
+      { name: "Agent workflows" },
+      { name: "Prompt & context engineering" },
+      { name: "LLM fundamentals" },
     ],
   },
 ];
 
 export const additionalTechnologies = [
-  "Socket.io",
   "JWT",
-  "REST APIs",
   "Agile",
   "Scrum",
-  "Selenium",
-  "K6",
-  "Responsive Design",
-  "Code Optimization",
-  "Performance Optimization",
+  "Python basics",
+  "Single Source of Truth",
+  "Cloud deployments",
 ];
 
 export interface Certificate {

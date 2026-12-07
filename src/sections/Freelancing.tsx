@@ -39,7 +39,7 @@ const Freelancing = () => (
               <h3 className="font-display font-bold text-mist-100">Clear scope. Flexible delivery.</h3>
             </div>
             <ul className="space-y-3 text-sm text-mist-400">
-              <li><span className="text-glow-cyan">01 /</span> Start with a discovery call and a written scope.</li>
+              <li><span className="text-glow-cyan">01 /</span> Start with a free 15–30 minute discovery conversation.</li>
               <li><span className="text-glow-cyan">02 /</span> Choose a fixed project, milestone plan, or ongoing support.</li>
               <li><span className="text-glow-cyan">03 /</span> Pricing adapts to requirements, complexity, schedule, and team needs.</li>
             </ul>
@@ -47,8 +47,8 @@ const Freelancing = () => (
           </div>
           <a href={`mailto:${profile.email}?subject=${encodeURIComponent("CodeBoss project enquiry")}`} className="group flex items-center justify-between gap-4 rounded-2xl border border-glow-cyan/25 bg-glow-cyan/[0.08] p-6 hover:bg-glow-cyan/[0.13] transition-colors">
             <span>
-              <span className="block text-xs font-mono uppercase tracking-[0.18em] text-glow-cyan">Have a project in mind?</span>
-              <span className="block font-display font-semibold text-mist-100 mt-2">Tell us what you’re building</span>
+              <span className="block text-xs font-mono uppercase tracking-[0.18em] text-glow-cyan">Free 15–30 minute project discussion</span>
+              <span className="block font-display font-semibold text-mist-100 mt-2">Explore the next step with CodeBoss</span>
             </span>
             <ArrowUpRight className="h-5 w-5 text-glow-cyan transition-transform group-hover:translate-x-1 group-hover:-translate-y-1" aria-hidden />
           </a>

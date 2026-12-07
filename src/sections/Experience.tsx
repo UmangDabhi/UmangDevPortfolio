@@ -35,7 +35,7 @@ const Experience = () => (
                     <h3 className="font-display font-bold text-lg text-mist-100">{exp.role}</h3>
                     <span
                       className={`shrink-0 px-2.5 py-1 text-[0.65rem] font-mono uppercase tracking-wider rounded-full border ${
-                        exp.type === "Full-time"
+                        exp.type !== "Internship"
                           ? "border-emerald-400/40 text-emerald-300 bg-emerald-400/10"
                           : "border-glow-indigo/40 text-glow-indigo bg-glow-indigo/10"
                       }`}
@@ -48,10 +48,12 @@ const Experience = () => (
                       <Briefcase className="h-3.5 w-3.5" />
                       {exp.company}
                     </span>
-                    <span className="flex items-center gap-1.5">
-                      <MapPin className="h-3.5 w-3.5" />
-                      {exp.location}
-                    </span>
+                    {exp.location && (
+                      <span className="flex items-center gap-1.5">
+                        <MapPin className="h-3.5 w-3.5" />
+                        {exp.location}
+                      </span>
+                    )}
                     <span className="font-mono text-xs text-mist-500">{exp.duration}</span>
                   </div>
                   <ul className="space-y-2.5">

@@ -1,37 +1,28 @@
-import { motion, useReducedMotion } from "framer-motion";
 import Reveal from "../components/Reveal";
 import SectionHeading from "../components/SectionHeading";
 import { additionalTechnologies, skillGroups } from "../data/portfolio";
 
 const Skills = () => {
-  const prefersReducedMotion = useReducedMotion();
-
   return (
     <section id="skills" className="py-24 sm:py-32">
       <div className="section-shell">
-        <SectionHeading index="05" label="Skills" title="The toolbox" />
+        <SectionHeading index="05" label="Skills & tools" title="The toolbox" />
+        <p className="max-w-2xl text-sm leading-relaxed text-mist-400 mb-8">
+          A practical mix of technologies and engineering methods from recent product work. The stack is selected to fit each project.
+        </p>
 
         <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-5">
           {skillGroups.map((group, groupIndex) => (
             <Reveal key={group.category} delay={(groupIndex % 3) * 0.07} className="glass-card glass-card-hover p-7">
-              <h3 className="mono-label mb-6">{group.category}</h3>
-              <div className="space-y-4">
+              <h3 className="mono-label mb-5">{group.category}</h3>
+              <div className="flex flex-wrap gap-2">
                 {group.skills.map((skill) => (
-                  <div key={skill.name}>
-                    <div className="flex justify-between items-baseline mb-1.5">
-                      <span className="text-sm text-mist-200">{skill.name}</span>
-                      <span className="font-mono text-xs text-glow-cyan/70">{skill.level}%</span>
-                    </div>
-                    <div className="h-1 rounded-full bg-white/[0.06] overflow-hidden">
-                      <motion.div
-                        initial={prefersReducedMotion ? false : { width: 0 }}
-                        whileInView={{ width: `${skill.level}%` }}
-                        viewport={{ once: true }}
-                        transition={{ duration: 1, ease: "easeOut" }}
-                        className="h-full rounded-full bg-gradient-to-r from-glow-cyan to-glow-indigo"
-                      />
-                    </div>
-                  </div>
+                  <span
+                    key={skill.name}
+                    className="rounded-full border border-glow-cyan/15 bg-glow-cyan/[0.06] px-3 py-1.5 text-xs leading-relaxed text-mist-200"
+                  >
+                    {skill.name}
+                  </span>
                 ))}
               </div>
             </Reveal>
